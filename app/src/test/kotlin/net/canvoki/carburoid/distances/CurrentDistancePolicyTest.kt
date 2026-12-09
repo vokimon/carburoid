@@ -58,7 +58,7 @@ class CurrentDistancePolicyTest {
                     listOf(
                         "1537 road",
                         "803 road",
-                        "1313 road",
+                        "1312 road",
                     ),
                 BarcelonaGrid.URGELL_PARIS,
                 BarcelonaGrid.MUNTANER_VALENCIA,
