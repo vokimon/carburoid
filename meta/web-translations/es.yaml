@@ -22,9 +22,9 @@ FEATURE_ROUND_TRIP_DETOUR_MODES_DESCRIPTION: |
 FEATURE_FREEDOM_AS_FEATURE_TITLE: Libertad como funcionalidad
 FEATURE_FREEDOM_AS_FEATURE_DESCRIPTION: |
   La licencia AGPLv3 protege tu libertad como usuaria.
-  El código lo mantiene la comunidad y cualquier persona puede auditarlo.
+  El código es mantenido por la comunidad y cualquiera puede auditarlo.
   Sin espías. Sin recolección de datos. Sin promoción pagada de gasolineras.
-  F‑Droid garantiza que los binarios provienen del código fuente tal como se publicó.
+  F-Droid garantiza que los instalables provienen del código exacto publicado, sin adiciones ocultas.
 FEATURE_FREEDOM_AS_FEATURE_ACTION_GITHUB: Código fuente
 FEATURE_FREEDOM_AS_FEATURE_ACTION_LICENSE: GNU Affero GPLv3 o posterior
 FEATURE_TRANSLATIONS_TITLE: Traducciones
@@ -33,7 +33,7 @@ FEATURE_TRANSLATIONS_DESCRIPTION: |
   Es un esfuerzo comunitario — traduce tu lengua con Weblate.
 FEATURE_TRANSLATIONS_ACTION_WEBLATE: Traducir
 ACTION_FDROID: Disponible en F‑Droid
-ACTION_DONATE: Haz una donación
+ACTION_DONATE: Apóyanos
 ACTION_SOCIAL: Síguenos
 ACTION_GOOGLE_PLAY: Google Play
 ACTION_APP_STORE: App Store

@@ -22,7 +22,7 @@ FEATURE_ROUND_TRIP_DETOUR_MODES_DESCRIPTION: |
     By setting a destination point, the detour distance is used instead.
 FEATURE_FREEDOM_AS_FEATURE_TITLE: Freedom as a feature
 FEATURE_FREEDOM_AS_FEATURE_DESCRIPTION: |
-    AGPLv3 protects your freedoms as user.
+    AGPLv3 license protects your freedoms as user.
     Code is maintained in community and anyone can audit it.
     No spyware. No data collection. No paid station doping.
     F-Droid ensures that binaries come from the source as published.
@@ -34,7 +34,7 @@ FEATURE_TRANSLATIONS_DESCRIPTION: |
     This is a community effort, translate your own language with Weblate.
 FEATURE_TRANSLATIONS_ACTION_WEBLATE: Translate
 ACTION_FDROID: Get it on F-Droid
-ACTION_DONATE: Donate
+ACTION_DONATE: Support us
 ACTION_SOCIAL: Follow us
 ACTION_GOOGLE_PLAY: Google Play
 ACTION_APP_STORE: App Store

@@ -24,13 +24,13 @@ FEATURE_FREEDOM_AS_FEATURE_DESCRIPTION: |
   La llicència AGPLv3 protegeix la teva llibertat com a usuària.
   El codi és mantingut per la comunitat i tothom el pot auditar.
   Sense espies. Sense recollida de dades. Sense promoció pagada de benzineres.
-  F-Droid assegura que els APK provenen del codi font tal com s'ha publicat.
-FEATURE_FREEDOM_AS_FEATURE_ACTION_GITHUB: Codi Font
+  F-Droid assegura que els instal·lables són generats amb el codi publicat sense addicions ocultes.
+FEATURE_FREEDOM_AS_FEATURE_ACTION_GITHUB: Codi font
 FEATURE_FREEDOM_AS_FEATURE_ACTION_LICENSE: GNU Affero GPLv3 o posterior
 FEATURE_TRANSLATIONS_TITLE: Traduccions
 FEATURE_TRANSLATIONS_DESCRIPTION: |
   Posem cura especial en donar suport a les llengües minoritàries.
-  És un esforç comunitari, tradueix la teva llengua amb Weblate.
+  És un esforç comunitari; tradueix la teva llengua amb Weblate.
 FEATURE_TRANSLATIONS_ACTION_WEBLATE: Traduiu
 ACTION_FDROID: Descarregueu a F-Droid
 ACTION_DONATE: Feu una donació
