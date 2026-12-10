@@ -8,9 +8,9 @@ interface GasStationApi {
 }
 
 object SpainGasStationApi : GasStationApi {
-    // https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/
+    // https://https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/
     private const val ENDPOINT =
-        "https://sedeaplicaciones.minetur.gob.es/" +
+        "https://energia.serviciosmin.gob.es/" +
             "ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/"
 
     override suspend fun getGasStations(): String =

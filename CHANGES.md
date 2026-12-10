@@ -1,5 +1,9 @@
 # Change log
 
+## Unreleased
+
+- 🐛 Updated new Spanish API address
+
 ## 1.6.5 (2026-05-17)
 
 PlotNavigator edge cases and more debug info for crashes

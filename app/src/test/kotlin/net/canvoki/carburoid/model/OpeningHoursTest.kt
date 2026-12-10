@@ -575,7 +575,7 @@ class OpeningHoursTest {
     @Test
     fun `round trip parse-serialize matches original for all specs in file`() {
         // Populate the file with
-        // $ curl -s "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/" | jq -r '..|.Horario? // empty' | sort | uniq  > app/src/test/resources/opening_hours_specs.txt
+        // $ curl -s "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/" | jq -r '..|.Horario? // empty' | sort | uniq  > app/src/test/resources/opening_hours_specs.txt
         val file = File("src/test/resources/opening_hours_specs.txt")
         val lines = file.readLines()
 

@@ -36,7 +36,7 @@ echo done
 # ./gradlew wrapper --gradle-version=8.14.3 --distribution-type=all
 
 # Fresh data
-# curl https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/ > devdata/stations-$(date -uI minutes).json
+# curl https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/ > devdata/stations-$(date -uI minutes).json
 
 # Fresh french data (Old record based, limited to 100 items pages)
 # curl https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=-1 > devdata/stations-france-$(date -uI minutes).json
