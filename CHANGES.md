@@ -5,6 +5,7 @@
 Important: New Spanish API URL
 
 - 🐛 Updated new Spanish API address
+- 🐛 Crash on activating location services from the Notification button. Closes #39
 - 📝 Updated website texts
 
 ## 1.6.5 (2026-05-17)

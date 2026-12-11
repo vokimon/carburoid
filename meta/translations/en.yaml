@@ -26,6 +26,7 @@ changes_1_6_6_md: |
   Important: New Spanish API URL
 
   - 🐛 Updated new Spanish API address
+  - 🐛 Crash on activating location services from the Notification button. Closes #39
   - 📝 Updated website texts
 changes_1_6_5_md: |-
   PlotNavigator edge cases and more debug info for crashes
