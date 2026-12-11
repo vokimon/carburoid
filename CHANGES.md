@@ -1,8 +1,11 @@
 # Change log
 
-## Unreleased
+## 1.6.6 (2026-12-10)
+
+Important: New Spanish API URL
 
 - 🐛 Updated new Spanish API address
+- 📝 Updated website texts
 
 ## 1.6.5 (2026-05-17)
 

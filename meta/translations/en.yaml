@@ -22,6 +22,11 @@ full_description_md: |-
   - 🌐 Translations available in Spanish, Catalan, Basque, Galician, Aragonese…
   - ☀️ Dark and Light themes
 keywords: gas station, petrol, gasoline, gasoil, diesel
+changes_1_6_6_md: |
+  Important: New Spanish API URL
+
+  - 🐛 Updated new Spanish API address
+  - 📝 Updated website texts
 changes_1_6_5_md: |-
   PlotNavigator edge cases and more debug info for crashes
 

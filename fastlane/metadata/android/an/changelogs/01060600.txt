@@ -1,0 +1,7 @@
+## 1.6.6 (2026-12-10)
+
+Important: New Spanish API URL
+
+- 🐛 Updated new Spanish API address
+- 📝 Updated website texts
+
