@@ -1,5 +1,7 @@
 package net.canvoki.carburoid.algorithms
 
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import net.canvoki.carburoid.distances.CurrentDistancePolicy
 import net.canvoki.carburoid.model.GasStation
 import java.time.Duration
@@ -17,6 +19,11 @@ class StationFilter(
 
     private typealias OnUpdate = suspend (List<GasStation>) -> Unit
 
+    // A cancelled request may still be running a non cancellable step
+    // when the one replacing it starts. Running them one at a time
+    // prevents distances from changing while they are being sorted.
+    private val mutex = Mutex()
+
     suspend fun filter(
         stations: List<GasStation>,
         config: FilterConfig? = null,
@@ -29,41 +36,45 @@ class StationFilter(
         stations: List<GasStation>,
         config: FilterConfig? = null,
         onUpdate: OnUpdate = {},
-    ): List<GasStation> {
-        if (config != null) this.config = config
-        this.stations = stations
-        computeCrowDistances()
-        sortByDistance()
-        paretoFilter()
-        notifyAndRefine(onUpdate)
-        return filteredStations
-    }
+    ): List<GasStation> =
+        mutex.withLock {
+            if (config != null) this.config = config
+            this.stations = stations
+            computeCrowDistances()
+            sortByDistance()
+            paretoFilter()
+            notifyAndRefine(onUpdate)
+            filteredStations
+        }
 
     suspend fun onReconfigure(
         config: FilterConfig,
         onUpdate: OnUpdate = {},
-    ): List<GasStation> {
-        this.config = config
-        paretoFilter()
-        onUpdate(filteredStations)
-        notifyAndRefine(onUpdate)
-        return filteredStations
-    }
+    ): List<GasStation> =
+        mutex.withLock {
+            this.config = config
+            paretoFilter()
+            onUpdate(filteredStations)
+            notifyAndRefine(onUpdate)
+            filteredStations
+        }
 
-    suspend fun onDistancesChange(onUpdate: OnUpdate = {}): List<GasStation> {
-        computeCrowDistances()
-        sortByDistance()
-        paretoFilter()
-        notifyAndRefine(onUpdate)
-        return filteredStations
-    }
+    suspend fun onDistancesChange(onUpdate: OnUpdate = {}): List<GasStation> =
+        mutex.withLock {
+            computeCrowDistances()
+            sortByDistance()
+            paretoFilter()
+            notifyAndRefine(onUpdate)
+            filteredStations
+        }
 
-    suspend fun onNewPrices(onUpdate: OnUpdate = {}): List<GasStation> {
-        paretoFilter()
-        onUpdate(filteredStations)
-        notifyAndRefine(onUpdate)
-        return filteredStations
-    }
+    suspend fun onNewPrices(onUpdate: OnUpdate = {}): List<GasStation> =
+        mutex.withLock {
+            paretoFilter()
+            onUpdate(filteredStations)
+            notifyAndRefine(onUpdate)
+            filteredStations
+        }
 
     private fun computeCrowDistances() {
         for (station in stations) {
